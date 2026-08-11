@@ -1,0 +1,6 @@
+{
+  "name": "VERALAQ Premium Lake",
+  "description": "VERALAQ Premium Lake kapı ve ahşap çözümleri kataloğu, model inceleme ve renk koleksiyonu web uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
